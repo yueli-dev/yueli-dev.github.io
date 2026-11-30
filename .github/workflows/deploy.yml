@@ -19,6 +19,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Install Chrome for printable CV export
+        uses: browser-actions/setup-chrome@v1
+      - name: Generate downloadable CV PDFs
+        run: |
+          CHROME=$(which chrome || which google-chrome)
+          "$CHROME" --headless --no-sandbox --disable-gpu --no-pdf-header-footer --print-to-pdf="$GITHUB_WORKSPACE/Yue_Li_Software_Engineer_CV.pdf" "file://$GITHUB_WORKSPACE/cv.html"
+          "$CHROME" --headless --no-sandbox --disable-gpu --no-pdf-header-footer --print-to-pdf="$GITHUB_WORKSPACE/Yue_Li_Research_CV.pdf" "file://$GITHUB_WORKSPACE/cv-research.html"
+          test -s Yue_Li_Software_Engineer_CV.pdf
+          test -s Yue_Li_Research_CV.pdf
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
