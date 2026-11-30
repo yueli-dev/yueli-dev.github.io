@@ -1,13 +1,13 @@
-# Yue Li — Frontend Engineer & Data Visualization
+# Yue Li — Software Engineer · Semiconductor Systems & Data Visualization
 
 Personal portfolio: **https://yueli-dev.github.io/**
 
-An English portfolio introducing Yue Li's frontend engineering, Vue/React, TypeScript, real-time visualization, and semiconductor software experience.
+An English portfolio introducing Yue Li's software engineering, Java, C#, Vue/React, TypeScript, real-time visualization and semiconductor software experience.
 
 ## Sections
 - About & skills
-- Four professional case studies: WaferMap, MMS, RTES, DHR
-- Experience and education
+- Five professional case studies: WaferMap, Yield Trend Dashboard, MMS, RTES, DHR
+- Experience (including a planned February–October 2027 research internship at Tsinghua University) and education
 - Contact
 
 ## Publishing
