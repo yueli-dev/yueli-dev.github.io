@@ -1,0 +1,23 @@
+# Yue Li — Frontend Engineer & Data Visualization
+
+Personal portfolio: **https://yueli-dev.github.io/**
+
+An English portfolio introducing Yue Li's frontend engineering, Vue/React, TypeScript, real-time visualization, and semiconductor software experience.
+
+## Sections
+- About & skills
+- Four professional case studies: WaferMap, MMS, RTES, DHR
+- Experience and education
+- Contact
+
+## Publishing
+The repository contains a standalone `index.html` (no build dependencies) and a GitHub Actions workflow at `.github/workflows/deploy.yml`.
+
+To publish, open **Settings → Pages** and select **GitHub Actions** under **Build and deployment → Source**. Then run the workflow from the Actions tab if necessary.
+
+## Notes
+- Project graphics are illustrative recreations, not production screenshots.
+- Source code and visualizations are public; no employer source code has been included.
+- This repository intentionally does not publish a full CV PDF or phone number. Contact the owner for a résumé.
+
+© Yue Li
