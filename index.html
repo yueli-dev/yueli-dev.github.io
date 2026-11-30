@@ -21,6 +21,81 @@ a{text-decoration:none;color:inherit}button{font:inherit}a:focus-visible{outline
 @media(max-width:720px){.top{height:65px}.top nav a:nth-child(2),.top nav a:nth-child(3){display:none}.top nav{gap:13px}.hero{grid-template-columns:1fr;padding:65px 0 75px;min-height:0}.hero h1{font-size:clamp(46px,10vw,68px)}.hero-art{max-width:510px;width:100%;aspect-ratio:1.2;box-shadow:8px 8px 0 #dfe3df}.wafer-figure{inset:40px 19% 14%}.section{padding:70px 0}.section-heading{display:block}.section-heading p{margin-top:15px}.stats-bar{grid-template-columns:repeat(3,1fr)}.stat+.stat{padding-left:15px}.stat strong{font-size:23px}.stat p{font-size:10px}.bento,.project-grid,.journey{grid-template-columns:1fr}.project-image{height:230px}.contact-grid{display:block}.contact-actions{margin-top:30px}}
 @media(max-width:390px){.container{width:calc(100% - 32px)}.top nav a:nth-child(1){display:none}.hero h1{font-size:42px}.entry{grid-template-columns:90px 1fr}.project-body{padding:20px}.footer{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Compact layout refinement: preserve the visual style while reducing excess scrolling */
+@media (min-width: 981px) {
+  .container { width:min(1220px,calc(100% - 64px)); }
+  .hero { padding:62px 0 64px; min-height:500px; grid-template-columns:1.14fr .78fr; gap:54px; }
+  .hero-art { max-width:410px; width:100%; justify-self:end; aspect-ratio:1.07; box-shadow:12px 12px 0 #dfe3df; }
+  .hero h1 { font-size:clamp(51px,5.4vw,74px); margin:21px 0 18px; }
+  .hero .lead { font-size:16px; line-height:1.65; margin-bottom:20px; }
+  .buttons { margin-top:24px; }
+  .hero-note { margin-top:17px; }
+  .project-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+  .project-image { height:180px; }
+  .project-body { padding:19px 21px 22px; }
+  .project-body h3 { font-size:20px; }
+  .project-body p { font-size:12.5px; line-height:1.6; min-height:82px; margin:8px 0 11px; }
+}
+.top { height:66px; }
+.section { padding:68px 0; }
+.section-heading { margin-bottom:27px; gap:30px; }
+.section-heading h2 { font-size:clamp(30px,3.8vw,46px); line-height:1.16; margin-top:8px; }
+.stats-bar .stat { padding-top:18px; padding-bottom:19px; }
+.stat strong { font-size:30px; }
+.bento { gap:12px; }
+.info-card { padding:22px 24px; min-height:0; }
+.info-card h3 { margin:9px 0 7px; font-size:20px; }
+.info-card p { font-size:13px; line-height:1.65; }
+.chipline { margin-top:15px; }
+.chip { padding:5px 8px; }
+.journey { gap:36px; }
+.entry { padding:17px 0; }
+.entry p { margin-top:6px; }
+.research-card { padding:23px; }
+.research-card h3 { margin:10px 0; font-size:23px; }
+.contact { padding:67px 0 36px; }
+.contact h2 { font-size:clamp(38px,5vw,61px); }
+.footer { margin-top:39px; }
+@media (min-width:721px) and (max-width:980px) {
+  .hero { padding:60px 0; min-height:440px; }
+  .hero-art { max-width:370px; aspect-ratio:1.05; }
+  .hero h1 { margin:18px 0; }
+  .hero .lead { font-size:15px; line-height:1.6; margin-bottom:16px; }
+  .buttons { margin-top:18px; }
+  .hero-note { margin-top:14px; }
+  .project-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
+  .project-image { height:185px; }
+  .project-body { padding:20px; }
+}
+@media (max-width:720px) {
+  .top { height:60px; }
+  .hero { padding:46px 0 49px; gap:27px; }
+  .hero h1 { margin:18px 0 14px; font-size:clamp(39px,9vw,56px); }
+  .hero .lead { font-size:15px; line-height:1.65; margin-bottom:17px; }
+  .buttons { margin-top:20px; gap:8px; }
+  .btn { padding:11px 13px; font-size:12px; }
+  .hero-note { margin-top:15px; }
+  .hero-art { max-width:430px; aspect-ratio:1.42; }
+  .wafer-figure { inset:37px 23% 13%; }
+  .art-header { top:14px; left:16px; right:16px; font-size:9px; }
+  .art-bottom { bottom:15px; left:16px; right:16px; }
+  .art-bottom strong { font-size:17px; }
+  .art-bottom span { font-size:9px; }
+  .section { padding:48px 0; }
+  .section-heading { margin-bottom:22px; }
+  .section-heading h2 { font-size:clamp(30px,7vw,40px); }
+  .stats-bar .stat { padding:14px 0; }
+  .stat strong { font-size:23px; }
+  .info-card { padding:20px; }
+  .project-image { height:185px; }
+  .project-body { padding:19px; }
+  .project-body p { min-height:0; margin-bottom:13px; }
+  .entry { padding:16px 0; }
+  .contact { padding:51px 0 29px; }
+  .footer { margin-top:34px; }
+}
+
 </style>
 </head>
 <body>
